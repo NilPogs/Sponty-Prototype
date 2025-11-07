@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us - Sponty</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#1e3a8a',
+                        accent: '#3b82f6'
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Loading Overlay -->
+    <div id="loadingOverlay" class="fixed inset-0 bg-black bg-opacity-50 z-50 hidden">
+        <div class="flex items-center justify-center h-full">
+            <div class="animate-spin rounded-full h-16 w-16 border-b-2 border-blue-600"></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="bg-black text-white shadow-lg">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="text-2xl font-bold text-blue-400">
+                    Sponty
+                </div>
+                <ul class="flex space-x-6">
+                    <li><a href="index.html" class="hover:text-blue-400 transition-colors nav-link">Home</a></li>
+                    <li><a href="about.html" class="hover:text-blue-400 transition-colors nav-link text-blue-400">About</a></li>
+                    <li><a href="checkout.html" class="hover:text-blue-400 transition-colors nav-link">Cart (<span id="cartCount">0</span>)</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- About Hero -->
+    <section class="bg-gradient-to-r from-blue-900 to-black text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl font-bold mb-4">About Sponty</h1>
+            <p class="text-xl">Your trusted motorcycle partner in the Philippines</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="py-16">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                    <div>
+                        <h2 class="text-3xl font-bold mb-6">Our Story</h2>
+                        <p class="text-gray-600 mb-4">
+                            Founded in 2025, Sponty has been at the forefront of the Philippine motorcycle industry. We started with a simple mission: to provide Filipinos with access to high-quality, reliable motorcycles that suit their lifestyle and budget.
+                        </p>
+                        <p class="text-gray-600 mb-4">
+                            From our humble beginnings in Davao City, we've grown to become one of the most trusted motorcycle dealers in the Philippines, serving thousands of satisfied customers across the archipelago.
+                        </p>
+                        <p class="text-gray-600">
+                            Our commitment to excellence, customer service, and community has made us the go-to destination for motorcycle enthusiasts nationwide.
+                        </p>
+                    </div>
+                    <div class="bg-gray-100 p-8 rounded-lg">
+                        <h3 class="text-2xl font-bold mb-4 text-blue-600">Why Choose Sponty?</h3>
+                        <ul class="space-y-3">
+                            <li class="flex items-center">
+                                <span class="text-blue-600 mr-3">✓</span>
+                                Authorized dealer for major brands
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-blue-600 mr-3">✓</span>
+                                Competitive pricing in PHP
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-blue-600 mr-3">✓</span>
+                                Comprehensive warranty coverage
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-blue-600 mr-3">✓</span>
+                                Expert maintenance services
+                            </li>
+                            <li class="flex items-center">
+                                <span class="text-blue-600 mr-3">✓</span>
+                                Nationwide delivery available
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Mission & Vision -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+                    <div class="bg-blue-50 p-8 rounded-lg">
+                        <h3 class="text-2xl font-bold mb-4 text-blue-600">Our Mission</h3>
+                        <p class="text-gray-700">
+                            To provide every Filipino with access to reliable, affordable, and high-quality motorcycles while delivering exceptional customer service and building lasting relationships with our community.
+                        </p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-lg">
+                        <h3 class="text-2xl font-bold mb-4 text-gray-800">Our Vision</h3>
+                        <p class="text-gray-700">
+                            To be the leading motorcycle retailer in the Philippines, known for our integrity, innovation, and commitment to empowering Filipino mobility through premium two-wheeled transportation.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Team -->
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold mb-8">Our Leadership Team</h2>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                        <!-- Founder 1 -->
+                        <div class="bg-white p-6 rounded-lg shadow-lg transform transition duration-700 opacity-0 translate-y-8 fade-in hover:-translate-y-2 hover:shadow-2xl">
+                            <img src="images/1.jpg" alt="Jesie Flores" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover shadow-md">
+                            <h4 class="text-xl font-bold mb-2">Jesie Flores</h4>
+                            <p class="text-blue-600 mb-2">Director of Sales</p>
+                            <p class="text-gray-600 text-sm">15+ years in the sales and automotive industry</p>
+                        </div>
+
+                        <!-- Founder 2 -->
+                        <div class="bg-white p-6 rounded-lg shadow-lg transform transition duration-700 opacity-0 translate-y-8 fade-in hover:-translate-y-2 hover:shadow-2xl">
+                            <img src="images/2.jpg" alt="Jam Cunanan" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover shadow-md">
+                            <h4 class="text-xl font-bold mb-2">Jam Cunanan</h4>
+                            <p class="text-blue-600 mb-2">Chief of Human Resources</p>
+                            <p class="text-gray-600 text-sm">Expert in Staffing and Compliance</p>
+                        </div>
+
+                        <!-- Founder 3 -->
+                        <div class="bg-white p-6 rounded-lg shadow-lg transform transition duration-700 opacity-0 translate-y-8 fade-in hover:-translate-y-2 hover:shadow-2xl">
+                            <img src="images/3.png" alt="Adnil Lumaras" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover shadow-md">
+                            <h4 class="text-xl font-bold mb-2">Adnil Lumaras</h4>
+                            <p class="text-blue-600 mb-2">Director of Operations</p>
+                            <p class="text-gray-600 text-sm">Motorcycle mechanic and engineer</p>
+                        </div>
+
+                        <!-- Founder 4 -->
+                        <div class="bg-white p-6 rounded-lg shadow-lg transform transition duration-700 opacity-0 translate-y-8 fade-in hover:-translate-y-2 hover:shadow-2xl">
+                            <img src="images/4.png" alt="Cyrille Cabahit" class="w-24 h-24 rounded-full mx-auto mb-4 object-cover shadow-md">
+                            <h4 class="text-xl font-bold mb-2">Cyrille Cabahit</h4>
+                            <p class="text-blue-600 mb-2">Director of Finance</p>
+                            <p class="text-gray-600 text-sm">Exert in the field of automative finance</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stats -->
+                <div class="bg-black text-white p-8 rounded-lg">
+                    <h2 class="text-3xl font-bold text-center mb-8 text-blue-400">Our Achievements</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-4 gap-8 text-center">
+                        <div>
+                            <div class="text-3xl font-bold text-blue-400 mb-2">5000+</div>
+                            <div class="text-gray-300">Happy Customers</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-blue-400 mb-2">50+</div>
+                            <div class="text-gray-300">Motorcycle Models</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-blue-400 mb-2">15+</div>
+                            <div class="text-gray-300">Service Centers</div>
+                        </div>
+                        <div>
+                            <div class="text-3xl font-bold text-blue-400 mb-2">4.8★</div>
+                            <div class="text-gray-300">Customer Rating</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold mb-4 text-blue-400">Sponty</h3>
+                    <p class="text-gray-300">Your trusted partner for premium motorcycles in the Philippines since 2020.</p>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li><a href="index.html" class="hover:text-blue-400">Home</a></li>
+                        <li><a href="about.html" class="hover:text-blue-400">About Us</a></li>
+                        <li><a href="#" class="hover:text-blue-400">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Contact Info</h4>
+                    <ul class="space-y-2 text-gray-300">
+                        <li>📍 Davao City, Philippines</li>
+                        <li>📞 +63 912 345 6789</li>
+                        <li>✉️ sales@sponty.com.ph</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-blue-400 hover:text-blue-300">Facebook</a>
+                        <a href="#" class="text-blue-400 hover:text-blue-300">Instagram</a>
+                        <a href="#" class="text-blue-400 hover:text-blue-300">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-8 pt-8 text-center text-gray-300">
+                <p>&copy; 2025 Sponty. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Fade-in animation for team members
+        document.addEventListener("DOMContentLoaded", () => {
+            const fadeEls = document.querySelectorAll('.fade-in');
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.remove('opacity-0', 'translate-y-8');
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.2 });
+
+            fadeEls.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
